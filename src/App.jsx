@@ -4,6 +4,11 @@ import { Canvas } from "@react-three/fiber";
 // import Lesson03Transforms from "./lessons/03-Transforms";
 import Lesson04RenderLoop from "./lessons/04-RenderLoop";
 import Lesson05CameraControls from "./lessons/05-CameraControls";
+import Lesson06HelpersGizmo from "./lessons/06-HelpersGizmo";
+import Lesson07LevaControls from "./lessons/07-LevaControls";
+import Lesson08Lights from "./lessons/08-Lights";
+import Lesson09Shadows from "./lessons/09-Shadows";
+import Lesson10LoadingModels from "./lessons/10-LoadingModels";
 
 function App() {
   return (
@@ -13,7 +18,12 @@ function App() {
         {/* <Lesson02bMaterials /> */}
         {/* <Lesson03Transforms /> */}
         {/* <Lesson04RenderLoop /> */}
-        <Lesson05CameraControls />
+        {/* <Lesson05CameraControls /> */}
+        {/* < Lesson06HelpersGizmo/> */}
+        {/* < Lesson07LevaControls/> */}
+        {/* < Lesson08Lights/> */}
+        {/* < Lesson09Shadows/> */}
+        < Lesson10LoadingModels/>
       </Canvas>
     </div>
   );
