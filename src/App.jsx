@@ -9,6 +9,9 @@ import Lesson07LevaControls from "./lessons/07-LevaControls";
 import Lesson08Lights from "./lessons/08-Lights";
 import Lesson09Shadows from "./lessons/09-Shadows";
 import Lesson10LoadingModels from "./lessons/10-LoadingModels";
+import Lesson11Textures from "./lessons/11-Textures";
+import Lesson12Raycasting from "./lessons/12-Raycasting";
+import Lesson13Audio from "./lessons/13-Audio";
 
 function App() {
   return (
@@ -23,7 +26,10 @@ function App() {
         {/* < Lesson07LevaControls/> */}
         {/* < Lesson08Lights/> */}
         {/* < Lesson09Shadows/> */}
-        < Lesson10LoadingModels/>
+        {/* < Lesson10LoadingModels/> */}
+        {/* < Lesson11Textures/> */}
+        {/* < Lesson12Raycasting/> */}
+        < Lesson13Audio/>
       </Canvas>
     </div>
   );
